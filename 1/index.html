@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Happy Mother's Day ❤️</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:linear-gradient(135deg,#fff5f7,#fdf6ff,#fffaf0);
+    overflow-x:hidden;
+    color:#5b4b51;
+}
+
+/* Floating Flowers */
+
+.flower{
+    position:fixed;
+    top:-10%;
+    font-size:28px;
+    opacity:0.7;
+    animation:fall linear infinite;
+    z-index:1;
+}
+
+.flower:nth-child(1){
+    left:10%;
+    animation-duration:12s;
+}
+
+.flower:nth-child(2){
+    left:30%;
+    animation-duration:16s;
+}
+
+.flower:nth-child(3){
+    left:55%;
+    animation-duration:13s;
+}
+
+.flower:nth-child(4){
+    left:80%;
+    animation-duration:18s;
+}
+
+@keyframes fall{
+    0%{
+        transform:translateY(-100px) rotate(0deg);
+    }
+
+    100%{
+        transform:translateY(120vh) rotate(360deg);
+    }
+}
+
+/* HERO */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:40px 20px;
+    position:relative;
+    z-index:2;
+}
+
+.hero-box{
+    background:rgba(255,255,255,0.25);
+    backdrop-filter:blur(15px);
+    border:1px solid rgba(255,255,255,0.3);
+    box-shadow:0 8px 32px rgba(0,0,0,0.1);
+    border-radius:30px;
+    padding:60px 40px;
+    max-width:900px;
+    animation:fadeIn 2s ease;
+}
+
+.hero h1{
+    font-size:4rem;
+    color:#d76d96;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:1.2rem;
+    line-height:1.8;
+    color:#6d5c63;
+    margin-bottom:35px;
+}
+
+.btn{
+    padding:14px 35px;
+    border:none;
+    border-radius:50px;
+    background:linear-gradient(135deg,#f7b6ca,#d9b8ff);
+    color:white;
+    font-size:1rem;
+    cursor:pointer;
+    transition:0.4s;
+    box-shadow:0 8px 20px rgba(0,0,0,0.1);
+}
+
+.btn:hover{
+    transform:translateY(-5px) scale(1.05);
+}
+
+/* Gallery */
+
+.gallery-section{
+    padding:80px 10%;
+    position:relative;
+    z-index:2;
+}
+
+.gallery-title{
+    text-align:center;
+    font-size:3rem;
+    margin-bottom:60px;
+    color:#cb6f91;
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:40px;
+}
+
+/* Polaroid */
+
+.photo-card{
+    background:white;
+    padding:15px 15px 35px;
+    border-radius:10px;
+    box-shadow:0 12px 30px rgba(0,0,0,0.12);
+    transition:0.4s ease;
+    transform:rotate(-2deg);
+}
+
+.photo-card:nth-child(even){
+    transform:rotate(2deg);
+}
+
+.photo-card:hover{
+    transform:scale(1.05) rotate(0deg);
+    box-shadow:0 18px 35px rgba(0,0,0,0.18);
+}
+
+.photo-card img{
+    width:100%;
+    height:420px;
+    object-fit:cover;
+    border-radius:8px;
+}
+
+.caption{
+    margin-top:18px;
+    text-align:center;
+    color:#7a6570;
+    font-size:1rem;
+    font-style:italic;
+}
+
+/* Footer */
+
+footer{
+    text-align:center;
+    padding:40px 20px;
+    color:#876d76;
+    font-size:1rem;
+}
+
+/* Fade Animation */
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    .hero h1{
+        font-size:2.5rem;
+    }
+
+    .hero p{
+        font-size:1rem;
+    }
+
+    .gallery-title{
+        font-size:2.2rem;
+    }
+
+    .photo-card img{
+        height:350px;
+    }
+
+}
+/* ABOUT SECTION */
+
+.about-section{
+    padding:40px 10% 80px;
+    position:relative;
+    z-index:2;
+}
+
+.about-box{
+    max-width:850px;
+    margin:auto;
+    text-align:center;
+    background:rgba(255,255,255,0.25);
+    backdrop-filter:blur(15px);
+    border:1px solid rgba(255,255,255,0.3);
+    box-shadow:0 8px 32px rgba(0,0,0,0.08);
+    border-radius:25px;
+    padding:45px 35px;
+}
+
+.about-box h2{
+    color:#cf6f93;
+    font-size:2.2rem;
+    margin-bottom:20px;
+}
+
+.about-box p{
+    color:#6e5a63;
+    font-size:1.1rem;
+    line-height:1.9;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Floating Flowers -->
+
+<div class="flower">🌸</div>
+<div class="flower">🌷</div>
+<div class="flower">🌺</div>
+<div class="flower">💮</div>
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+
+<div class="hero-box">
+
+<h1>Happy Mother’s Day, Mom ❤️</h1>
+
+<p>
+  Your love makes every day brighter and every moment special.
+  Thank you for always being my strength, my comfort, and my biggest supporter.
+  No matter where life takes me, your care and warmth will always feel like home.
+
+  You have filled my life with kindness, laughter, and unforgettable memories.
+  Every smile of yours brings peace, and every hug feels like the safest place in the world.
+</p>
+
+<button class="btn" onclick="document.getElementById('gallery').scrollIntoView()">
+View Memories ✨
+</button>
+
+</div>
+
+</section>
+
+<!-- ABOUT MOM SECTION -->
+
+<section class="about-section">
+
+  <div class="about-box">
+
+    <h2>For The Most Wonderful Mom 💖</h2>
+
+    <p>
+      Your love makes every day brighter and every moment special.
+      Thank you for always being my strength, my comfort, and my biggest supporter.
+      No matter where life takes me, your care and warmth will always feel like home.
+    </p>
+
+  </div>
+
+</section>
+
+<!-- MEMORY GALLERY -->
+
+<section class="gallery-section" id="gallery">
+
+<h2 class="gallery-title">Memory Gallery 📸</h2>
+
+<div class="gallery">
+
+<!-- PHOTO 1 -->
+
+<div class="photo-card">
+<img src="photo1.jpeg" alt="Family Memory">
+<div class="caption">Together Forever ❤️</div>
+</div>
+
+<!-- PHOTO 2 -->
+
+<div class="photo-card">
+<img src="photo2.jpeg" alt="Mother Memory">
+<div class="caption">Your Smile Lights Up Everything ✨</div>
+</div>
+
+<!-- PHOTO 3 -->
+
+<div class="photo-card">
+<img src="photo3.jpeg" alt="Beautiful Mother">
+<div class="caption">Beautiful Memories That Last Forever 💕</div>
+</div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+Made with Love for Mom 💖
+</footer>
+
+</body>
+</html>
